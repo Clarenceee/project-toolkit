@@ -1,0 +1,4 @@
+interface:
+  display_name: "Toolkit ML Training"
+  short_description: "Plan and verify tabular ML workflows in Project Toolkit"
+  default_prompt: "Use $toolkit-ml-training to assess the available data and choose a validation plan for this model."
