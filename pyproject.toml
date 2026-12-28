@@ -28,6 +28,12 @@ migrations = [
     "alembic>=1.13,<2",
     "psycopg2-binary>=2.9,<3",
 ]
+ml = [
+    "joblib>=1.4,<2",
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<4",
+    "scikit-learn>=1.5,<2",
+]
 
 [build-system]
 requires = ["hatchling>=1.27,<2"]

@@ -3277,6 +3277,13 @@ migrations = [
     { name = "psycopg2-binary" },
     { name = "sqlalchemy" },
 ]
+ml = [
+    { name = "joblib" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "pandas" },
+    { name = "scikit-learn" },
+]
 mlflow = [
     { name = "mlflow" },
 ]
@@ -3294,20 +3301,24 @@ requires-dist = [
     { name = "alembic", marker = "extra == 'migrations'", specifier = ">=1.13,<2" },
     { name = "apache-airflow", marker = "extra == 'airflow'", specifier = ">=2.10,<3" },
     { name = "apache-airflow-providers-cncf-kubernetes", marker = "extra == 'airflow'", specifier = ">=8,<10" },
+    { name = "joblib", marker = "extra == 'ml'", specifier = ">=1.4,<2" },
     { name = "kubernetes", marker = "extra == 'airflow'", specifier = ">=28,<32" },
     { name = "metaflow", marker = "extra == 'metaflow'", specifier = ">=2.12,<3" },
     { name = "mlflow", marker = "extra == 'mlflow'", specifier = ">=3,<4" },
     { name = "numpy", marker = "extra == 'drift'", specifier = ">=1.26,<3" },
+    { name = "numpy", marker = "extra == 'ml'", specifier = ">=1.26,<3" },
     { name = "openai", marker = "extra == 'evaluation'", specifier = ">=2,<3" },
     { name = "pandas", marker = "extra == 'drift'", specifier = ">=2.2,<3" },
+    { name = "pandas", marker = "extra == 'ml'", specifier = ">=2.2,<4" },
     { name = "psycopg2-binary", marker = "extra == 'migrations'", specifier = ">=2.9,<3" },
     { name = "pydantic", specifier = ">=2.7,<3" },
     { name = "pydantic-ai", marker = "extra == 'agents'", specifier = ">=1,<2" },
     { name = "pyyaml", specifier = ">=6,<7" },
+    { name = "scikit-learn", marker = "extra == 'ml'", specifier = ">=1.5,<2" },
     { name = "scipy", marker = "extra == 'drift'", specifier = ">=1.12,<2" },
     { name = "sqlalchemy", marker = "extra == 'migrations'", specifier = ">=1.4.49,<2" },
 ]
-provides-extras = ["agents", "evaluation", "mlflow", "airflow", "metaflow", "drift", "migrations"]
+provides-extras = ["agents", "evaluation", "mlflow", "airflow", "metaflow", "drift", "migrations", "ml"]
 
 [package.metadata.requires-dev]
 dev = [

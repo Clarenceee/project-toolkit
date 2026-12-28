@@ -86,6 +86,8 @@ uv sync --extra agents --extra evaluation --extra mlflow
 
 Add any workflow extras you use to that same command: `airflow`, `metaflow`, `drift`, or `migrations`.
 
+The optional `ml` extra provides [tabular ML helpers](reusable_helpers/ml_core/README.md) for time-aware validation, feature selection, dimensionality reduction, model comparison, calibration, local model artifacts and reproducible scoring. The [toolkit-ml-training skill](.agents/skills/toolkit-ml-training/SKILL.md) guides model development in this checkout. The helpers accept explicit arguments and require no service configuration.
+
 The MLflow command line scripts wrap the reusable adapters. The model logger expects an importable MLflow `PythonModel` object:
 
 ```bash
